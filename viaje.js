@@ -1,6 +1,12 @@
 // Time machine (after Tim Urban), adapted from the Ferrovial and CDP decks.
-// Panels are painted by scenes.js. To use photos instead, define before this script:
-//   window.VIAJE_PHOTOS = { city: 'img/viaje-dubai.jpg', fire: 'img/viaje-fire.jpg', ... }
+// Each stop is a photo. Override any of them by defining window.VIAJE_PHOTOS before this script.
+window.VIAJE_PHOTOS = Object.assign({
+  fire: 'img/viaje-fire.jpg',
+  wheat: 'img/viaje-wheat.jpg',
+  ship: 'img/viaje-ship.jpg',
+  city: 'img/viaje-dubai.jpg',
+  future: 'img/viaje-future.jpg'
+}, window.VIAJE_PHOTOS || {});
 window.initViaje = function (slideEl) {
   const SW = 1920, SH = 1080;
   const COL = { bg: 0x07080b, acento: 0x9db8ff, papel: 0xfafafa, gris: 0x687587 };
@@ -13,14 +19,14 @@ window.initViaje = function (slideEl) {
   ];
   const byId = {}; ERAS.forEach(e => byId[e.id] = e);
   const SEQUENCE = ['y2026', 'y1750', 'm12000', 'm100000', 'y2026', 'y2045'];
-  const SCENES = window.VIAJE_SCENES, PHOTOS = window.VIAJE_PHOTOS || {};
+  const PHOTOS = window.VIAJE_PHOTOS;
 
   const canvas = slideEl.querySelector('.vj-canvas');
   const yearValue = slideEl.querySelector('.vj-year');
   const minimap = slideEl.querySelector('.vj-minimap');
   const cursorDot = slideEl.querySelector('.vj-cursor');
   const flashEl = slideEl.querySelector('.vj-flash');
-  const still = slideEl.querySelector('.vj-still canvas');
+  const still = slideEl.querySelector('.vj-still img');
 
   function fmtYear(y) { const v = Math.round(y); if (v <= 0) return Math.abs(v).toLocaleString('en-US') + ' BC'; return v < 10000 ? String(v) : v.toLocaleString('en-US'); }
 
@@ -28,7 +34,7 @@ window.initViaje = function (slideEl) {
   function fallback() {
     slideEl.classList.add('fallback');
     let i = 0;
-    function show() { const era = byId[SEQUENCE[i]]; const s = SCENES[era.photo](1.5); still.width = s.width; still.height = s.height; still.getContext('2d').drawImage(s, 0, 0); yearValue.textContent = era.label; }
+    function show() { const era = byId[SEQUENCE[i]]; still.src = PHOTOS[era.photo]; yearValue.textContent = era.label; }
     show();
     return { enter() { show(); }, leave() {}, handle(dir) { const n = i + dir; if (n < 0 || n >= SEQUENCE.length) return false; i = n; show(); return true; } };
   }
@@ -126,7 +132,7 @@ window.initViaje = function (slideEl) {
     const pin = new THREE.Mesh(new THREE.CircleGeometry(.052, 32), silver); pin.position.z = .18; clock.add(pin);
     group.add(clock); markers.push({ minute: minuteHand, hour: hourHand, second: secondHand });
 
-    const tex = PHOTOS[era.photo] ? loader.load(PHOTOS[era.photo]) : new THREE.CanvasTexture(SCENES[era.photo](1.5));
+    const tex = loader.load(PHOTOS[era.photo]);
     tex.anisotropy = 8;
     const panel = new THREE.Mesh(new THREE.PlaneGeometry(32, 18), new THREE.MeshBasicMaterial({ map: tex })); panel.position.set(0, 13.5, 0); group.add(panel);
     const sh = new THREE.Mesh(new THREE.PlaneGeometry(40, 14), new THREE.MeshBasicMaterial({ map: shTex, transparent: true, depthWrite: false })); sh.rotation.x = -Math.PI / 2; sh.position.set(0, 0.02, 1.5); group.add(sh);

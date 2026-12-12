@@ -10,7 +10,7 @@
 <div id="stage">
 <!-- ================= OPENING ================= -->
 <section class="slide cover" data-nav="Start|Creating Value in a Digital World">
-  <canvas class="sky"></canvas>
+  <div class="sky"></div>
   <div class="inner">
     <p class="kicker">Mitsui &amp; Co. · Strategic Business Development Program · Day 2</p>
     <h1 class="giant">Creating Value in a <span class="a">Digital World</span></h1>
@@ -21,11 +21,11 @@
 
 <section class="slide viaje" data-nav="Opening|The time machine">
   <canvas class="vj-canvas"></canvas>
-  <div class="vj-still"><canvas></canvas></div>
+  <div class="vj-still"><img src="img/viaje-dubai.jpg" alt="The Dubai skyline at night, seen across the water"></div>
   <div class="vj-hud"><span class="vj-year">2026</span></div>
   <div class="vj-minimap"><div class="vj-cursor"></div></div>
   <div class="vj-flash"></div>
-  <p class="vj-credit">Idea: Tim Urban, Wait But Why · Scenes drawn for this session</p>
+  <p class="vj-credit">Idea: Tim Urban, Wait But Why · 2026 photo: Dubai, Robert Bock, CC0</p>
 </section>
 
 <section class="slide black center">
@@ -120,19 +120,13 @@
   </div>
 </section>
 
-<section class="slide">
-  <div class="inner two">
-    <div>
-      <p class="kicker">What changed</p>
-      <h1 class="h1">How long a task can AI finish on its own?</h1>
-      <p class="sub">2023: five minutes.<br>2025: almost five hours.</p>
-      <p class="src">Source: METR · length of the tasks AI completes without help</p>
-    </div>
-    <div class="tower">
-      <div class="bar b1"><em>5 min</em><i></i><span>2023</span></div>
-      <div class="bar b2 step"><em>almost 5 h</em><i></i><span>2025</span></div>
-    </div>
-  </div>
+<section class="slide black tower" data-nav="Data|How long can AI work on its own?">
+  <canvas class="tw-canvas" aria-label="Chart: the length of task an AI can finish on its own, from five minutes in 2023 to forty hours in November 2026, with the trend reaching 200 hours in July 2027"></canvas>
+  <div class="tw-cap"><small>How long a task can AI finish on its own?</small>2023: five minutes. 2025: <b>almost five hours.</b></div>
+  <div class="step tw" data-cap="&lt;small&gt;One year later&lt;/small&gt;November 2026: &lt;b&gt;forty hours.&lt;/b&gt;"></div>
+  <div class="step tw" data-cap="&lt;small&gt;If the trend holds&lt;/small&gt;July 2027: &lt;b class=&quot;r&quot;&gt;two hundred hours.&lt;/b&gt; Five working weeks."></div>
+  <div class="step tw" data-cap="Precise predictions are useless.&lt;br&gt;&lt;b&gt;The direction is not.&lt;/b&gt;"></div>
+  <p class="src">Source: METR, November 2026 · tasks the AI completes half the time · dashed: trend, not a measurement</p>
 </section>
 
 <section class="slide">
@@ -203,12 +197,13 @@
   </div>
 </section>
 
-<section class="slide">
+<section class="slide foto">
+  <img src="img/line-shaft.jpg" alt="A factory floor driven by belts from a single overhead shaft">
   <div class="inner">
     <p class="kicker">It happened before</p>
-    <h1 class="h1">In 1900, factories swapped the steam engine for an electric motor. And kept the same factory.</h1>
-    <p class="statement step a" style="margin-top:50px">The gains came decades later, when they redesigned the factory.</p>
-    <p class="src">Paul David · The Dynamo and the Computer, 1990</p>
+    <h1 class="h1">In 1900, factories brought in the electric motor. And kept the same factory.</h1>
+    <p class="statement step a" style="margin-top:44px">The gains came decades later, when they redesigned the factory.</p>
+    <p class="src">Paul David · The Dynamo and the Computer, 1990 · Photo: HAER, Library of Congress</p>
   </div>
 </section>
 
@@ -249,7 +244,7 @@
       <div class="card"><p class="bignum" style="color:var(--fog)">≈0</p><p class="cap">gain for the most experienced.</p></div>
     </div>
     <p class="statement step" style="margin-top:50px;font-size:54px">The assistant carried the know-how of the best people to everyone else.</p>
-    <p class="src">Brynjolfsson, Li and Raymond · Generative AI at Work · Quarterly Journal of Economics, 2025</p>
+    <p class="src">Brynjolfsson, Li and Raymond · Generative AI at Work · NBER working paper, 2023</p>
   </div>
 </section>
 
@@ -807,6 +802,19 @@ Then tell us which of our assumptions you trust least.</pre></div>
   </div>
 </section>
 
+<section class="slide vote" data-nav="Vote|The room decides">
+  <div class="inner">
+    <div class="top"><p class="kicker">The final vote</p><span class="hands">One vote each · not for your own team</span></div>
+    <h1 class="h1">Which opportunity would you back <span class="a">first?</span></h1>
+    <div class="tally">
+      <button type="button" class="team" aria-label="Add a vote for Team 1"><span class="count">0</span><span class="col"><i></i></span><b>Team 1</b></button>
+      <button type="button" class="team" aria-label="Add a vote for Team 2"><span class="count">0</span><span class="col"><i></i></span><b>Team 2</b></button>
+      <button type="button" class="team" aria-label="Add a vote for Team 3"><span class="count">0</span><span class="col"><i></i></span><b>Team 3</b></button>
+      <div class="verdict"><p class="vote-total"><b>0</b> votes</p><p class="statement step a winner"></p></div>
+    </div>
+  </div>
+</section>
+
 <section class="slide">
   <div class="inner">
     <p class="kicker">The shift · for every role in the room</p>
@@ -886,7 +894,7 @@ Then tell us which of our assumptions you trust least.</pre></div>
 </section>
 
 <section class="slide cover thanks" data-nav="Close|Thank you">
-  <canvas class="sky"></canvas>
+  <div class="sky"></div>
   <div class="inner">
     <h1 class="giant">Thank you.</h1>
     <div class="contact"><p><b>Javier Fuentes Ibáñez</b>Mitsui &amp; Co. Strategic Business Development Program · Day 2</p><p><b>The Independent Sentinel</b>theindependentsentinel.substack.com</p></div>
@@ -898,11 +906,11 @@ Then tell us which of our assumptions you trust least.</pre></div>
 <div id="foot"><span>Mitsui &amp; Co. · Strategic Business Development Program · Day 2 · Creating Value in a Digital World</span><span class="pag"></span></div>
 </div>
 <div id="ctl" role="group" aria-label="Deck controls"><button type="button" data-a="prev" aria-label="Previous">←</button><button type="button" data-a="next" aria-label="Next">→</button><button type="button" data-a="index">Index</button><button type="button" data-a="full">Full screen</button></div>
-<div id="index" role="dialog" aria-label="Index"><div class="box"><h2>Index <button type="button" class="x">Close</button></h2><div class="grid"></div><p class="keys">Arrows or space: move · T: start or pause the timer · R: reset the timer · O: index · F: full screen · B: black screen</p></div></div>
+<div id="index" role="dialog" aria-label="Index"><div class="box"><h2>Index <button type="button" class="x">Close</button></h2><div class="grid"></div><p class="keys">Arrows or space: move · T: start or pause the timer · R: reset the timer · O: index · F: full screen · B: black screen · M: motion on or off · Vote slide: click a team or press 1, 2, 3 to add a vote, with Shift to remove</p></div></div>
 <div id="black"></div>
 <script src="three.min.js"></script>
-<script src="scenes.js"></script>
 <script src="viaje.js"></script>
 <script src="deck.js"></script>
+<script src="tower.js"></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 // Deck engine: fixed 1920x1080 stage, steps, timers, copy buttons, canvas tour, index.
-// Keys: arrows or space to move · T start or pause the timer · R reset it · O index · F full screen · B black screen.
+// Keys: arrows or space to move · T start or pause the timer · R reset it · O index · F full screen · B black screen · M motion on or off · 1 2 3 add a vote.
 (function () {
   'use strict';
   const stage = document.getElementById('stage');
@@ -17,10 +17,30 @@
     const hot = (m.dataset.hot || '').split(',').map(Number);
     m.innerHTML = BLOCKS.map((b, i) => '<div class="' + (hot.includes(i + 1) ? 'hot' : '') + '">' + b + '<i>' + (i + 1) + '</i></div>').join('');
   });
-  if (window.VIAJE_SCENES) {
-    const s = window.VIAJE_SCENES.city(1.5);
-    document.querySelectorAll('canvas.sky, .vj-still canvas').forEach(c => { c.width = s.width; c.height = s.height; c.getContext('2d').drawImage(s, 0, 0); });
+  // CRT accent: every accent word in a title gets scanlines, RGB separation and signal tears.
+  document.querySelectorAll('.giant span.a, .h1 span.a, .h2 span.a, .statement span.a').forEach(a => {
+    const words = a.textContent.trim().split(/\s+/); a.textContent = '';
+    words.forEach((w, i) => { const c = document.createElement('span'); c.className = 'crt-accent'; c.dataset.text = w; c.textContent = w; if (i) a.appendChild(document.createTextNode(' ')); a.appendChild(c); });
+  });
+
+  // ---------- final vote ----------
+  const voteSlide = document.querySelector('.slide.vote'), teams = voteSlide ? [...voteSlide.querySelectorAll('.team')] : [];
+  let votes = teams.map(() => 0);
+  try { const v = JSON.parse(sessionStorage.getItem('mitsui-votes')); if (Array.isArray(v) && v.length === teams.length) votes = v.map(n => Math.max(0, n | 0)); } catch (_) {}
+  function drawVotes() {
+    const max = Math.max(...votes, 0), scale = Math.max(max, 5), total = votes.reduce((a, b) => a + b, 0);
+    teams.forEach((t, i) => { t.querySelector('.count').textContent = votes[i]; t.querySelector('i').style.height = (votes[i] / scale * 100) + '%'; t.classList.toggle('lead', max > 0 && votes[i] === max); });
+    voteSlide.querySelector('.vote-total b').textContent = total;
+    const lead = teams.filter((t, i) => max > 0 && votes[i] === max).map(t => t.querySelector('b').textContent);
+    voteSlide.querySelector('.winner').textContent = !lead.length ? 'No votes yet.' : lead.length === 1 ? 'The room backs ' + lead[0] + '.' : 'A tie: ' + lead.slice(0, -1).join(', ') + ' and ' + lead[lead.length - 1] + '.';
+    try { sessionStorage.setItem('mitsui-votes', JSON.stringify(votes)); } catch (_) {}
   }
+  function vote(i, d) { if (!teams[i]) return; votes[i] = Math.max(0, votes[i] + d); drawVotes(); }
+  teams.forEach((t, i) => {
+    t.addEventListener('click', e => { vote(i, e.shiftKey ? -1 : 1); t.blur(); });
+    t.addEventListener('contextmenu', e => { e.preventDefault(); vote(i, -1); });
+  });
+  if (voteSlide) drawVotes();
 
   document.querySelectorAll('.prompt').forEach(p => {
     const b = document.createElement('button'); b.className = 'copy'; b.type = 'button'; b.textContent = 'Copy'; p.appendChild(b);
@@ -120,6 +140,7 @@
   document.addEventListener('keydown', e => {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     const k = e.key, onCtl = e.target.closest && e.target.closest('button,.timer');
+    if (voteSlide && slides[cur] === voteSlide && /^Digit[1-9]$/.test(e.code)) { e.preventDefault(); vote(+e.code.slice(5) - 1, e.shiftKey ? -1 : 1); return; }
     if (index.classList.contains('on')) { if (k === 'Escape' || k === 'o' || k === 'O') toggleIndex(false); return; }
     if (onCtl && (k === ' ' || k === 'Enter')) { if (e.target.classList.contains('timer')) { e.preventDefault(); toggleTimer(e.target); } return; }
     if (k === 'ArrowRight' || k === 'ArrowDown' || k === 'PageDown' || k === ' ' || k === 'Enter') { e.preventDefault(); next(); }
@@ -128,6 +149,7 @@
     else if (k === 'f' || k === 'F') fullscreen();
     else if (k === 'b' || k === 'B' || k === '.') document.body.classList.toggle('is-black');
     else if (k === 'o' || k === 'O' || k === 'Escape') toggleIndex();
+    else if (k === 'm' || k === 'M') document.documentElement.classList.toggle('motion-off');
     else if (k === 't' || k === 'T') { const t = slides[cur].querySelector('.timer'); if (t) toggleTimer(t); }
     else if (k === 'r' || k === 'R') { const t = slides[cur].querySelector('.timer'); if (t) resetTimer(t); }
   });
