@@ -8,5 +8,6 @@ Open `index.html`. Arrows or space to move. `index.html#N` jumps to slide N.
 - Vote slide: click a team or press `1`, `2`, `3` to add a vote. Shift removes one.
 
 Files: `index.html` (slides), `deck.css` and `deck.js` (engine), `viaje.js` (time machine), `tower.js` (METR chart), `FUENTES.md` (sources).
+Files: `index.html` (slides), `deck.css` and `deck.js` (engine), `viaje.js` (time machine), `frontier.js`: jagged frontier, guided tour over one SVG (from the Ferrovial deck).
 
 Local rehearsal: `python3 -m http.server 8791`, then open `http://localhost:8791/`.

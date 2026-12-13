@@ -371,3 +371,23 @@ html.motion-off .crt-accent{background:none;-webkit-text-fill-color:currentColor
 .verdict{align-self:center;padding-left:40px}
 .vote-total{font-size:30px;color:var(--fog);letter-spacing:.02em} .vote-total b{color:var(--paper);font-weight:600;font-size:1.5em;font-variant-numeric:tabular-nums;margin-right:.15em}
 .verdict .winner{margin-top:26px;font-size:60px}
+
+.two>.prompt+.prompt{margin-top:0}
+body:has(.slide.tower.on) #foot span:first-child{visibility:hidden}
+
+/* ---------- jagged frontier: guided tour over one SVG ---------- */
+.slide.frontier-tour{padding:0}
+.frontier-head{position:absolute;top:92px;left:150px;right:150px;display:flex;justify-content:space-between;align-items:center;z-index:2}
+.frontier-head .kicker{margin:0}
+.frontier-legend{display:flex;gap:40px;font-size:24px;font-weight:500}
+.frontier-legend span:first-child{color:#9DB5FF} .frontier-legend span:last-child{color:#FF8A6B}
+.frontier-window{position:absolute;inset:160px 40px 290px;overflow:hidden}
+.frontier-window svg{width:100%;height:100%;display:block;overflow:hidden}
+.frontier-caption{position:absolute;left:150px;right:150px;bottom:120px;height:150px}
+.frontier-intro,.frontier-beat{position:absolute;inset:0;text-align:center;transition:opacity .5s}
+.frontier-caption h2{color:var(--sky);font-size:62px;line-height:1.05;font-weight:600;letter-spacing:-.035em}
+.frontier-caption p{font-size:30px;margin-top:18px;color:#C9CED8}
+.frontier-tour.has-focus .frontier-intro{visibility:hidden;opacity:0}
+.frontier-beat{visibility:hidden!important;opacity:0!important}
+.frontier-beat.frontier-active{visibility:visible!important;opacity:1!important;transform:none}
+.frontier-note{position:absolute;left:150px;right:150px;bottom:70px;text-align:center;color:#7C8494;font-size:18px;letter-spacing:.04em}
