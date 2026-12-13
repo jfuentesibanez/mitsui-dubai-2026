@@ -2,7 +2,7 @@
 
 Contrastado en la web el 12/12/2026. ✅ confirmado · ⚠️ con matiz.
 
-- ✅ **Dell'Acqua et al.** HBS Working Paper 24-013 (2023). 758 consultores de BCG con GPT-4. Más de un 40 % de calidad dentro de la frontera. 19 puntos menos de acierto fuera. https://papers.ssrn.com/abstract=4573321
+- ✅ **Patel, Hosanagar, Krishnan, Callison-Burch y Lakhani.** BusinessCaseBench, working paper (arXiv 2607.16057, v5 de 10/08/2026; Wharton, CMU, HBS; sin revisión por pares). 615 preguntas de 238 casos. Mejor modelo (Claude Sonnet 4.6): 88,4 % de nota media y respuesta completa en el 49,6 % de las preguntas, que la slide redondea a 1 de cada 2. Sustituye a Dell'Acqua (2023), retirado por antiguo. https://arxiv.org/abs/2607.16057
 - ✅ **M-Pesa.** Safaricom la lanzó en Kenia en marzo de 2007. https://www.safaricom.co.ke/media-center-landing/press-releases/kenya-marks-10-years-of-m-pesa-transforming-lives
 - ⚠️ **Paul David, 1990.** "The Dynamo and the Computer", AER 80(2). David no dice que las fábricas quitaran la máquina de vapor: añadieron motores eléctricos y mantuvieron ejes y correas. Las ganancias llegaron en los años veinte, con el rediseño. La slide dice ahora "brought in the electric motor". Foto: HAER, Library of Congress.
 - ⚠️ **Brynjolfsson, Li y Raymond.** 5.179 agentes, +34 % en novatos e impacto mínimo en expertos son del working paper del NBER (2023), y la slide cita el NBER. La versión del QJE (2025) da 5.172 agentes y +30 %. https://www.nber.org/papers/w31161
