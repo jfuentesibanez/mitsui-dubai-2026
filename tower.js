@@ -109,13 +109,13 @@
       const w = [wx(END.x), END.h, 0], v = view(w);
       if (v[2] > NEAR) { const q = scr(v); ctx.strokeStyle = RED; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(q[0], q[1], f * .55, 0, 7); ctx.stroke(); }
       text('200 h', w, f * 1.7, RED, 1, 'right', -f, -f * .5, '600');
-      text('July 2027 · trend', w, f, DIM, 1, 'right', -f, f * 1.1);
+      text('July 2027 · scenario', w, f, DIM, 1, 'right', -f, f * 1.1);
       if (stage === 3) text('2023 – 2025', [wx(2023.2), 0, 0], f * 1.1, INK, .9, 'right', -f * 1.2, 0);
     }
   }
 
   function frame(now) {
-    const key = KEY[stage], k = clamp((now - t0) / key.ms), e = ease(k);
+    const key = KEY[stage], k = document.documentElement.classList.contains('motion-off') ? 1 : clamp((now - t0) / key.ms), e = ease(k);
     xr = lerp(from.xr, key.xr, e);
     const logmix = (a, b) => Math.exp(lerp(Math.log(a), Math.log(b), e));   // pull back at a constant ratio, so the climb feels steady
     cam.C = [lerp(from.C[0], key.C[0], e), logmix(from.C[1], key.C[1]), logmix(from.C[2], key.C[2])];

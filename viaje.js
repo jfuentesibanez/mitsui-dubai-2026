@@ -36,9 +36,9 @@ window.initViaje = function (slideEl) {
     let i = 0;
     function show() { const era = byId[SEQUENCE[i]]; still.src = PHOTOS[era.photo]; yearValue.textContent = era.label; }
     show();
-    return { enter() { show(); }, leave() {}, handle(dir) { const n = i + dir; if (n < 0 || n >= SEQUENCE.length) return false; i = n; show(); return true; } };
+    return { enter(back) { i = back ? SEQUENCE.length-1 : 0; show(); }, leave() {}, handle(dir) { const n = i + dir; if (n < 0 || n >= SEQUENCE.length) return false; i = n; show(); return true; } };
   }
-  if (!window.THREE) return fallback();
+  if (!window.THREE || location.protocol === 'file:') return fallback();
   let renderer;
   try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true }); } catch (e) { return fallback(); }
 
@@ -180,6 +180,12 @@ window.initViaje = function (slideEl) {
   }
   // returns true if the machine consumes the keypress; false if the deck should move
   function handle(dir) {
+    if (reduced()) {
+      if (seqIndex + dir < 0 || seqIndex + dir >= SEQUENCE.length) return false;
+      seqIndex += dir;
+      showStill();
+      return true;
+    }
     if (flight || zoomAnim) return true;
     if (dir > 0) {
       if (view === 'overview') { if (finished) return false; startZoom('in'); view = 'zoom'; }
@@ -223,9 +229,35 @@ window.initViaje = function (slideEl) {
     cursorDot.style.left = (cursorFromCamX(camPos.x) * 100) + '%';
     renderer.render(scene, camera);
   }
+  const reduced = () => document.documentElement.classList.contains('motion-off');
+  function showStill() {
+    const era = byId[SEQUENCE[seqIndex]];
+    still.src = PHOTOS[era.photo];
+    still.alt = 'Time machine, ' + era.label;
+    yearValue.textContent = era.label;
+  }
+  function motion() {
+    cancelAnimationFrame(frameId);
+    slideEl.classList.toggle('fallback', reduced());
+    slideEl.classList.remove('zoomed');
+    flight = zoomAnim = pendingTravel = null;
+    view = 'overview'; finished = false;
+    currentId = SEQUENCE[seqIndex];
+    currentYear = byId[currentId].year;
+    slideEl.querySelectorAll('.visited').forEach(el => el.classList.remove('visited'));
+    SEQUENCE.slice(0, seqIndex + 1).forEach(revealStation);
+    setCurrentLabel(currentId);
+    const pose = stationCam(currentId);
+    camPos.copy(pose.pos); camLook.copy(pose.look);
+    camera.fov = BASE_FOV; camera.updateProjectionMatrix();
+    yearValue.classList.remove('traveling');
+    yearValue.textContent = byId[currentId].label;
+    if (reduced()) showStill();
+    else { sizeRenderer(); frameId = requestAnimationFrame(animate); }
+  }
   return {
-    enter() { if (active) return; active = true; sizeRenderer(); frameId = requestAnimationFrame(animate); },
+    enter(back) { active = true; seqIndex = back ? SEQUENCE.length - 1 : 0; motion(); },
     leave() { active = false; cancelAnimationFrame(frameId); frameId = null; lastNow = 0; },
-    handle
+    motion, handle
   };
 };
