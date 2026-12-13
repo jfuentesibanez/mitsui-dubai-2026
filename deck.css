@@ -59,9 +59,9 @@ b.a,strong.a,.a{color:var(--sky);font-weight:inherit} .light .a{color:var(--blue
 .cover .giant{font-size:136px;max-width:1300px}
 .cover .who{margin-top:56px;padding-top:28px;border-top:1px solid rgba(255,255,255,.3);width:fit-content;font-size:32px;color:#E6E8EC;line-height:1.45}
 .cover .who span{display:block;font-size:24px;color:var(--fog)}
-.plate{position:absolute;right:150px;bottom:150px;z-index:3;display:flex;align-items:center;gap:44px;background:var(--paper);padding:26px 40px;border-radius:6px}
+.plate{position:absolute;right:150px;bottom:150px;z-index:3;display:flex;align-items:center;gap:44px;filter:drop-shadow(0 2px 18px rgba(0,0,0,.6))}
 .plate img{display:block;height:118px;width:auto} .plate img.hs{height:74px}
-.plate i{width:1px;height:92px;background:#C9CDD4}
+.plate i{width:1px;height:92px;background:rgba(250,250,250,.4)}
 
 /* ---------- chapter ---------- */
 .chapter .inner{border-top:2px solid rgba(255,255,255,.85);padding-top:54px}
@@ -302,6 +302,7 @@ body.no-chrome #foot{opacity:.45}
   --crt-color:#3860BE; --crt-stripe:#6F93EE; --crt-glow:#3860BE66;
   position:relative;display:inline-block;white-space:nowrap;
   padding-inline-end:.12em;margin-inline-end:-.12em;
+  padding-block:.14em;margin-block:-.14em;
   color:var(--crt-color);-webkit-text-fill-color:transparent;
   background:repeating-linear-gradient(0deg,var(--crt-color) 0px,var(--crt-color) 3px,var(--crt-stripe) 3px,var(--crt-stripe) 5px);
   -webkit-background-clip:text;background-clip:text;
@@ -309,7 +310,7 @@ body.no-chrome #foot{opacity:.45}
 }
 .light .crt-accent{--crt-stripe:#274A9E;--crt-glow:#3860BE22}
 .blue .crt-accent{--crt-color:#fff;--crt-stripe:#C9D8FF;--crt-glow:#ffffff44}
-.crt-accent::before,.crt-accent::after{content:attr(data-text);position:absolute;inset:0;pointer-events:none;opacity:0;background:none;-webkit-text-fill-color:currentColor}
+.crt-accent::before,.crt-accent::after{content:attr(data-text);position:absolute;inset:.14em 0;pointer-events:none;opacity:0;background:none;-webkit-text-fill-color:currentColor}
 .crt-accent::before{color:#32f9f1;text-shadow:3px 0 #32f9f180}
 .crt-accent::after{color:#ff3b9d;text-shadow:-3px 0 #ff3b9d80}
 .slide.on .crt-accent{animation:crt-signal 8.6s steps(1,end) .8s infinite,crt-scan 6.7s linear infinite}
