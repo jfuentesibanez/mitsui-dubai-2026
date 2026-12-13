@@ -431,3 +431,4 @@ body:has(.slide.film.on) #foot span:first-child{visibility:hidden}
 .ex .meta span.cap{border-style:dashed;background:#E4EBFA}
 .cards.copilot{margin-top:50px} .cards.copilot .card .n{margin-bottom:22px}
 .cards.copilot ul{list-style:none} .cards.copilot li{font-size:33px;line-height:1.3;letter-spacing:-.02em;padding:16px 0;border-top:1px solid var(--line-d);color:var(--paper)}
+.ex .meta{flex:none} .ex .meta span{white-space:nowrap}
