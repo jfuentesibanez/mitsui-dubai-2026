@@ -1,12 +1,12 @@
 /* "The real chart": METR time horizons on a linear scale, as a tower you fly up.
    World units: x = 2 per year from 2023, y = hours (true linear scale), z = depth.
    Everything is line work projected by hand onto a 2D canvas; no library needed.
-   Driven by how many .step elements of the slide are .on. */
+   Only .tw steps move the camera. The closing question keeps the last view. */
 (() => {
   const slide = document.querySelector('.slide.tower');
   if (!slide) return;
   const cv = slide.querySelector('canvas'), cap = slide.querySelector('.tw-cap'), ctx = cv.getContext('2d');
-  const steps = [...slide.querySelectorAll('.step')];
+  const steps = [...slide.querySelectorAll('.step.tw')];
   const cap0 = cap.innerHTML;
 
   const P = [
