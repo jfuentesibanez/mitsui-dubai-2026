@@ -18,7 +18,7 @@
     m.innerHTML = BLOCKS.map((b, i) => '<div class="' + (hot.includes(i + 1) ? 'hot' : '') + '">' + b + '<i>' + (i + 1) + '</i></div>').join('');
   });
   // CRT accent: every accent word in a title gets scanlines, RGB separation and signal tears.
-  document.querySelectorAll('.giant span.a, .h1 span.a, .h2 span.a, .statement span.a, .statement.a:not(.winner)').forEach(a => {
+  document.querySelectorAll('.giant span.a, .h1 span.a, .h2 span.a, .statement span.a, .statement.a:not(.winner), .giant.a, .h1.a, .h2.a').forEach(a => {
     const words = a.textContent.trim().split(/\s+/); a.textContent = '';
     words.forEach((w, i) => { const c = document.createElement('span'); c.className = 'crt-accent'; c.dataset.text = w; c.textContent = w; if (i) a.appendChild(document.createTextNode(' ')); a.appendChild(c); });
   });

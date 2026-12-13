@@ -38,3 +38,7 @@ Todas las cifras son de las propias empresas. Las citas se leyeron con una herra
 - ✅ **Capitec.** Más de 394.000 pagos fraudulentos frenados en el año hasta febrero de 2026. ITWeb, 22/04/2026. https://www.itweb.co.za/article/capitec-ramps-up-ai-smart-id-rollout/kLgB17ezVJxM59N4
 - ✅ **Safaricom Fuliza.** 17,7 millones de clientes en el año hasta marzo de 2026. Capital FM, 11/05/2026. La slide no afirma cómo se fijan los límites de crédito. https://allafrica.com/stories/202605110306.html
 - Reservas contrastadas: Aramco (2.600 millones de dólares de valor por IA en 2025), Commercial Bank of Dubai (39.000 horas con Copilot), Discovery Bank, MTN MoMo Uganda, M-KOPA, Jumia, Tabby. Sin cifra verificable: DP World, Maersk, Emirates, Careem, Twiga, Pula, Apollo.
+
+### Copilot, dos versiones
+
+- ✅ Copilot Chat (sin licencia adicional): respuestas con web, subida y análisis de archivos. Con licencia: datos de trabajo (correo, reuniones, chats, archivos), agentes Researcher y Analyst y acceso prioritario a los modelos. Microsoft ha cambiado los nombres de los productos varias veces; la slide usa nombres genéricos. Comprobado el 13/12/2026. [Microsoft Support](https://support.microsoft.com/en-au/microsoft-365-copilot/how-copilot-chat-works-with-and-without-a-microsoft-365-copilot-license) · [Microsoft Learn](https://learn.microsoft.com/en-us/copilot/overview)
