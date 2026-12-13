@@ -42,3 +42,11 @@ Todas las cifras son de las propias empresas. Las citas se leyeron con una herra
 ### Copilot, dos versiones
 
 - ✅ Copilot Chat (sin licencia adicional): respuestas con web, subida y análisis de archivos. Con licencia: datos de trabajo (correo, reuniones, chats, archivos), agentes Researcher y Analyst y acceso prioritario a los modelos. Microsoft ha cambiado los nombres de los productos varias veces; la slide usa nombres genéricos. Comprobado el 13/12/2026. [Microsoft Support](https://support.microsoft.com/en-au/microsoft-365-copilot/how-copilot-chat-works-with-and-without-a-microsoft-365-copilot-license) · [Microsoft Learn](https://learn.microsoft.com/en-us/copilot/overview)
+
+## Cierre: Jack Dorsey (añadido el 13/12/2026)
+
+- Clip `video/dorsey-company.mp4` (49 s, minutos 4:34 a 5:23 de la entrevista). Dorsey dice que la empresa es una tecnología para repartir información, tareas y responsabilidad, heredada de GE, HP, Silicon Graphics y Google.
+- Fuente: Harvard Business Review, Innovation Summit 2026, "Block's Jack Dorsey on Building a Company Around Intelligence", publicado en noviembre de 2026. https://hbr.org/podcast/2026/11/innovation-summit-2026-blocks-jack-dorsey-on-building-a-company-around-intelligence
+- Vídeo obtenido de un post de X del 9/12/2026. ⚠️ Material de HBR: revisar derechos de uso antes de proyectar fuera del aula.
+- "When building is easy, judgement is the hard part" es paráfrasis (minuto 8:56 aprox.). "Diminished, unchanged, amplified. It is a decision" adapta su respuesta final (35:02). ⚠️ Leído en subtítulos automáticos, no cotejado con el audio. Por eso no van entre comillas.
+- En la misma entrevista se mencionan los despidos de Block de 2026. El clip no los incluye.

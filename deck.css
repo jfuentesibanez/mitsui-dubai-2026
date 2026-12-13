@@ -434,3 +434,4 @@ body:has(.slide.film.on) #foot span:first-child{visibility:hidden}
 .ex .meta{flex:none} .ex .meta span{white-space:nowrap}
 .ex .meta{align-items:center}
 .ex .meta span{line-height:26px}
+.film-cap{background:rgba(0,0,0,.6);padding:8px 16px;border-radius:8px;left:134px}
