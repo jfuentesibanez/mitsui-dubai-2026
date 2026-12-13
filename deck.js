@@ -83,6 +83,16 @@
     } catch (_) {}
   }
   const timers = [...document.querySelectorAll('.timer')];
+  // Exercises 7 and 10 continue on the following prompt slide.
+  // Move the original timer so its deadline and controls stay in sync.
+  const promptTimers = new Map();
+  slides.forEach((exercise, i) => {
+    if (!/^Exercise (7|10)\|/.test(exercise.dataset.nav || '')) return;
+    const timer = exercise.querySelector('.timer'), prompts = slides[i + 1];
+    if (timer && prompts?.querySelector('.inner .prompt')) {
+      promptTimers.set(prompts, { exercise, timer, home: timer.parentElement });
+    }
+  });
   timers.forEach(t => {
     t._total = t._left = Math.round(parseFloat(t.dataset.min) * 60); t._run = false; t.tabIndex = 0; t.setAttribute('role', 'button'); t.setAttribute('aria-label', 'Timer, ' + t.dataset.min + ' minutes');
     t.innerHTML = '<svg viewBox="0 0 128 128" aria-hidden="true"><circle class="tr" cx="64" cy="64" r="56"/><circle class="pg" cx="64" cy="64" r="56" stroke-dasharray="' + RING + '" stroke-dashoffset="0"/></svg><div><div class="tt"></div><div class="th"></div></div>';
@@ -115,9 +125,17 @@
   // ---------- navigation ----------
   function go(n, fromBack) {
     n = Math.max(0, Math.min(slides.length - 1, n)); if (n === cur) return;
-    const old = slides[cur];
-    if (old) { old.classList.remove('on'); const h = hooks.get(old); if (h) h.leave(); old.querySelectorAll('.timer').forEach(t => { if (t._run) toggleTimer(t); }); }
-    cur = n; const s = slides[cur];
+    const old = slides[cur], s = slides[n];
+    const leaving = promptTimers.get(old), entering = promptTimers.get(s);
+    if (old) {
+      old.classList.remove('on');
+      const h = hooks.get(old); if (h) h.leave();
+      const continuing = leaving?.exercise === s || entering?.exercise === old;
+      if (!continuing) old.querySelectorAll('.timer').forEach(t => { if (t._run) toggleTimer(t); });
+      if (leaving) leaving.home.append(leaving.timer);
+    }
+    if (entering) s.querySelector('.inner').append(entering.timer);
+    cur = n;
     s.classList.add('on');
     if (s.classList.contains('viaje')) {
       if (!hooks.has(s)) { try { hooks.set(s, window.initViaje(s)); } catch (e) { console.error(e); } }
