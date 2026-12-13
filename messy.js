@@ -77,7 +77,7 @@
       });
       ctx.globalAlpha = 1;
     }
-    if (!snap && slide.classList.contains('on')) raf = requestAnimationFrame(draw);
+    if (slide.classList.contains('on')) raf = requestAnimationFrame(draw);
   }
   function update() {
     const idx = beats.reduce((last, e, i) => e.classList.contains('on') ? i : last, -1);
