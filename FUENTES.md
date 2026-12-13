@@ -19,3 +19,22 @@ Contrastado en la web el 12/12/2026. ✅ confirmado · ⚠️ con matiz.
 - Taller del 16 con DMEAE (slides de los tres días y del puente): con Alicia o Shaima'a.
 - "Three questions from Day 1": con Carlos Santana.
 - Acceso a Copilot.
+
+## Añadido el 13/12/2026
+
+- ✅ **Deloitte, Australia Occidental (noviembre de 2026).** El gobierno suspendió a Deloitte de contratos públicos hasta tres meses por un informe de 166.000 A$ con referencias inexactas y discrepancias aritméticas. Las fuentes no coinciden en el alcance de la suspensión; la slide solo dice "suspended". Recorte: Big4News, 26/11/2026. [ABC News](https://www.abc.net.au/news/2026-11-25/deloitte-suspended-from-wa-govt-contracts-after-ai-uni-merger-/107427546) · [Big4News](https://www.big4news.com/p/deloitte-western-australia-government-ban-ai-errors) · [OECD.AI](https://oecd.ai/en/incidents/2026-11-25-0784)
+- ✅ **Arup (recorte).** CNN Business, actualizado el 17/05/2024. https://edition.cnn.com/2024/05/16/tech/arup-deepfake-scam-loss-hong-kong-intl-hnk/index.html
+- ✅ **Garicano, Li y Wu, "Messy Jobs".** Ensayo "Take the messy job", Silicon Continent, 02/01/2026, y libro *Messy Jobs: The Work That AI Cannot Reach* (2026). Los tres niveles y sus ejemplos (junior contract lawyer, litigation lawyer, senior manager) salen de su presentación en el PIIE, 25/09/2026. El libro y el artículo del NYT no se pudieron abrir. [Ensayo](https://www.siliconcontinent.com/p/a-new-years-letter-to-a-young-person) · [Slides PIIE](https://www.piie.com/sites/default/files/2026-09/2026-09-25garcianoppt.pdf)
+- ⚠️ **Radiólogos.** Más de 700 modelos de IA de radiología autorizados por la FDA, récord de 1.208 plazas de residencia en 2025 y 36 % del tiempo dedicado a interpretar imágenes (estudio de 2012 en tres hospitales). Fuente: Deena Mousa, Works in Progress, 25/09/2025. **Cifras leídas con una herramienta de extracción: comprobar en la página antes de la sesión.** https://worksinprogress.co/issue/the-algorithm-will-see-you-now/
+- Vídeo `video/hinton-radiology.mp4`: "Geoff Hinton: On Radiology", canal de Creative Destruction Lab (YouTube 2HMPRXstSvQ), 1:24. Traído del deck de Roma.
+
+### Casos reales del bloque 1 (propuesta, pendiente de acordar con Mitsui)
+
+Todas las cifras son de las propias empresas. Las citas se leyeron con una herramienta de extracción: **comprobar la redacción exacta en cada página.**
+
+- ⚠️ **AD Ports Group.** "a third faster" al redactar documentos y correos. Es un caso de cliente de Microsoft (fuente de proveedor). https://www.microsoft.com/en/customers/story/25589-ad-ports-group-azure-ai-foundry
+- ✅ **ADNOC.** 500 millones de dólares de valor adicional en 2023 con más de 30 herramientas de IA. Reuters, 05/03/2024. ADNOC no explica cómo calcula el valor. https://www.thestar.com.my/tech/tech-news/2024/03/05/adnoc-says-ai-added-500-million-of-extra-value-in-2023
+- ⚠️ **Helium Health (HeliumCredit).** 10,9 millones de dólares a más de 460 centros en Nigeria y Kenia. Nigeria Health Watch, 29/09/2025. Escala pequeña y medio especializado. https://nigeriahealthwatch.com/articles/torchlight/helium-credit-is-financing-africas-private-clinics-one-loan-at-a-time/
+- ✅ **Capitec.** Más de 394.000 pagos fraudulentos frenados en el año hasta febrero de 2026. ITWeb, 22/04/2026. https://www.itweb.co.za/article/capitec-ramps-up-ai-smart-id-rollout/kLgB17ezVJxM59N4
+- ✅ **Safaricom Fuliza.** 17,7 millones de clientes en el año hasta marzo de 2026. Capital FM, 11/05/2026. La slide no afirma cómo se fijan los límites de crédito. https://allafrica.com/stories/202605110306.html
+- Reservas contrastadas: Aramco (2.600 millones de dólares de valor por IA en 2025), Commercial Bank of Dubai (39.000 horas con Copilot), Discovery Bank, MTN MoMo Uganda, M-KOPA, Jumia, Tabby. Sin cifra verificable: DP World, Maersk, Emirates, Careem, Twiga, Pula, Apollo.

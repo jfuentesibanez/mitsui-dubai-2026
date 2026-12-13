@@ -391,3 +391,38 @@ body:has(.slide.tower.on) #foot span:first-child{visibility:hidden}
 .frontier-beat{visibility:hidden!important;opacity:0!important}
 .frontier-beat.frontier-active{visibility:visible!important;opacity:1!important;transform:none}
 .frontier-note{position:absolute;left:150px;right:150px;bottom:70px;text-align:center;color:#7C8494;font-size:18px;letter-spacing:.04em}
+
+/* ---------- news clipping as a polaroid ---------- */
+.clip .inner{display:grid;grid-template-columns:1fr 760px;gap:90px;align-items:center}
+.clip .h1{font-size:66px} .clip .sub{font-size:31px;margin-top:30px} .clip .statement{font-size:50px;margin-top:34px} .clip .src{margin-top:34px}
+.polaroid{background:#fff;padding:22px 22px 14px;border-radius:4px;box-shadow:0 34px 90px rgba(0,0,0,.65),0 2px 0 rgba(255,255,255,.5) inset;transform:rotate(2.6deg)}
+.polaroid.left{transform:rotate(-2.2deg)}
+.polaroid img{display:block;width:100%;border:1px solid #E4E6EA}
+.polaroid figcaption{font-family:var(--script);font-size:44px;line-height:1.2;color:#2A2D34;text-align:center;padding-top:10px}
+.slide.on .polaroid{animation:polaroid-drop .9s cubic-bezier(.2,.9,.25,1.15) .25s both}
+@keyframes polaroid-drop{from{opacity:0;transform:translateY(-70px) rotate(-7deg) scale(1.08)}}
+
+/* ---------- video ---------- */
+.slide.film{padding:0;background:#000}
+.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+.film-cap{position:absolute;left:150px;top:70px;z-index:2;font-size:22px;letter-spacing:.04em;color:#AEB5C2;pointer-events:none;text-shadow:0 2px 12px #000}
+.film-cap b{color:var(--paper);font-weight:600}
+.film.playing .film-cap{opacity:0;transition:opacity .6s}
+body:has(.slide.film.on) #foot span:first-child{visibility:hidden}
+
+/* ---------- jobs versus tasks ---------- */
+.slide.messy{padding:0}
+.messy canvas{position:absolute;inset:0;width:100%;height:100%}
+.messy.has-focus .frontier-intro{visibility:hidden;opacity:0}
+.messy-labels{position:absolute;left:0;right:0;top:648px;height:90px}
+.messy-labels p{position:absolute;width:520px;margin-left:-260px;text-align:center;font-size:27px;color:#C9CED8;transition:opacity .6s}
+.messy-labels p:nth-child(1){left:390px} .messy-labels p:nth-child(2){left:960px} .messy-labels p:nth-child(3){left:1530px}
+.messy-labels b{display:block;font-size:19px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--sky);margin-bottom:8px}
+.messy[data-stage="2"] .messy-labels p:not(:nth-child(1)),.messy[data-stage="3"] .messy-labels p:nth-child(1){opacity:.3}
+.messy .frontier-caption h2{font-size:58px}
+
+/* ---------- real cases: guess the level ---------- */
+.case .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:38px} .case .top .kicker{margin:0}
+.case .h1{font-size:72px;max-width:1500px}
+.verdict-row{display:flex;align-items:center;gap:34px;margin-top:52px;font-size:36px;color:var(--fog);letter-spacing:-.02em}
+.case-ans{flex:none;font-size:24px;font-weight:700;letter-spacing:.14em;color:var(--sky);border:1.5px solid currentColor;border-radius:6px;padding:12px 20px}

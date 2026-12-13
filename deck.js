@@ -23,6 +23,18 @@
     words.forEach((w, i) => { const c = document.createElement('span'); c.className = 'crt-accent'; c.dataset.text = w; c.textContent = w; if (i) a.appendChild(document.createTextNode(' ')); a.appendChild(c); });
   });
 
+  // ---------- video: V plays or pauses, leaving the slide stops it ----------
+  document.querySelectorAll('.film video').forEach(v => {
+    const s = v.closest('.slide');
+    v.addEventListener('play', () => s.classList.add('playing')); v.addEventListener('pause', () => s.classList.remove('playing'));
+    v.addEventListener('focus', () => v.blur());
+    new MutationObserver(() => { if (!s.classList.contains('on')) v.pause(); }).observe(s, { attributes: true, attributeFilter: ['class'] });
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key.toLowerCase() !== 'v' || e.metaKey || e.ctrlKey) return;
+    const v = document.querySelector('.slide.film.on video'); if (v) v.paused ? v.play() : v.pause();
+  });
+
   // ---------- final vote ----------
   const voteSlide = document.querySelector('.slide.vote'), teams = voteSlide ? [...voteSlide.querySelectorAll('.team')] : [];
   let votes = teams.map(() => 0);
