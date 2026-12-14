@@ -471,3 +471,35 @@ body:has(.slide.film.on) #foot span:first-child{visibility:hidden}
 .slide.pic .inner{flex:1;min-width:0}
 .slide.pic .h1{font-size:68px}
 .slide.pic .statement{font-size:48px;margin-top:40px}
+.slide.pic.solo{justify-content:center;padding:0;background:#000}
+.slide.pic.solo>img{width:auto;height:1080px;aspect-ratio:1;border-radius:0}
+body:has(.slide.solo.on) #foot{visibility:hidden}
+.slide.pic.solo.paper{background:#fff}
+.slide.pic.solo.paper>img{aspect-ratio:auto;object-fit:contain}
+
+/* ---------- flicker on the big chapter numbers ---------- */
+.chapter .mark::before,.chapter .mark::after{content:attr(data-text);position:absolute;inset:0;pointer-events:none;opacity:0}
+.chapter .mark::before{color:rgba(50,249,241,.4)}
+.chapter .mark::after{color:rgba(255,59,157,.4)}
+.slide.on.chapter .mark{animation:mark-signal 6.4s steps(1,end) .9s infinite}
+.slide.on.chapter .mark::before{animation:crt-tear-cyan 5.9s steps(1,end) 1s infinite}
+.slide.on.chapter .mark::after{animation:crt-tear-magenta 7.7s steps(1,end) 1.15s infinite}
+@keyframes mark-signal{
+  0%,6%,21%,100%{transform:none;color:rgba(255,255,255,.1)}
+  1%{transform:translateX(.012em) skewX(-2deg);color:rgba(255,255,255,.22)}
+  2.4%{transform:translateX(-.01em) skewX(1deg);color:rgba(255,255,255,.05)}
+  3.6%{transform:none;color:rgba(255,255,255,.17)}
+  19.5%{transform:skewX(-1deg);color:rgba(255,255,255,.16)}
+}
+.messy-labels small{display:block;font-size:21px;color:#8E97A8;margin-top:6px}
+
+/* ---------- vertical bar pairs ---------- */
+.vcharts{margin-top:40px;gap:90px;align-items:end}
+.vlab{font-size:24px;color:var(--fog);margin-bottom:22px}
+.vbars{display:flex;align-items:flex-end;gap:34px;height:400px;border-bottom:1px solid var(--line-d);padding-bottom:0}
+.vb{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;position:relative;padding-bottom:0}
+.vb i{display:block;width:100%;background:var(--blue);border-radius:6px 6px 0 0;min-height:6px}
+.vb .v{font-size:40px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.vb .y{position:absolute;top:100%;margin-top:12px;font-size:21px;color:var(--fog);white-space:nowrap}
+.vb.hot i{background:var(--warn)} .vb.hot .v{color:var(--warn)}
+.vcharts+.src{margin-top:70px}

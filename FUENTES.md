@@ -94,3 +94,10 @@ Tres slides nuevas, marcadas "Try it". ⚠️ Confirmar en un portátil de Mitsu
 - Slides "What you said yesterday", "Check Copilot on yesterday" y el paso 2 del Ejercicio 6: salen del resumen que Alicia envió el 14/12/2026. Lo escribió Copilot a partir de la transcripción de las presentaciones de grupo del Día 1. Es un resumen, no citas literales.
 - Las cinco conclusiones de "Check Copilot on yesterday" son texto literal de ese resumen.
 - Tercer freno ("Decisions are made too far from the market") y "broken telephone": de las hojas "Cascade into my business" del Día 1 (fotos de Alicia, 14/12/2026). Las hojas son confidenciales y de uso en el taller: las fotos no están en el deck.
+
+## La fábrica y el motor eléctrico: gráfico (añadido el 14/12/2026)
+
+- **Warren D. Devine Jr., "From Shafts to Wires", Journal of Economic History 43(2), 1983.** Leído el PDF. https://gwern.net/doc/economics/automation/1983-devine.pdf
+- Cuota de motores eléctricos en la potencia mecánica de las fábricas de EE. UU. (tabla 3, datos de DuBoff): 475 de 9.853 mil CV en 1899 (5 %), 4.582 de 18.563 en 1909 (25 %), 15.612 de 29.394 en 1919 (53 %), 33.844 de 43.158 en 1929 (78 %).
+- Productividad del trabajo en manufacturas (tabla 2, índice de Kendrick, 1879 = 100): 146,2 en 1899; 166,5 en 1909; 186,6 en 1919; 321,5 en 1929. Los crecimientos por década (+14 %, +12 %, +72 %) son cálculo propio a partir de ese índice.
+- **Paul David, "The Dynamo and the Computer", AER 80(2), 1990.** Leído el PDF. Menos del 5 % en 1899; algo más de la mitad a principios de los años veinte, cuatro décadas después de la primera central; la mitad de la aceleración de 5 puntos de la PTF en 1919-29 se asocia al aumento de motores. https://gwern.net/doc/economics/automation/1990-david.pdf
