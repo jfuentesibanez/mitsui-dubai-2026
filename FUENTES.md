@@ -80,3 +80,17 @@ Tres slides nuevas, marcadas "Try it". ⚠️ Confirmar en un portátil de Mitsu
 ## Cierre: la provocación (añadido el 14/12/2026)
 - **"A hierarchy exists to move information. AI moves it better.":** paráfrasis de Dorsey en la misma entrevista de HBR. Él dice que la jerarquía sirve para que la información fluya y que la IA "diminishes the need for the communication hierarchy". No dice "better" con esa palabra.
 - **"Technologies become obsolete. So can a company.":** idea de Javier, no de Dorsey. Dorsey no dice que la empresa quede obsoleta. No atribuírsela.
+
+## Apertura: Perelman y los Problemas del Milenio (añadido el 14/12/2026)
+
+- **Perelman:** conjetura de Poincaré, planteada en 1904. Premio del Clay Mathematics Institute concedido en 2010; lo rechazó. https://www.claymath.org/millennium-problems/
+- **Foto de Perelman:** reutilizada del deck de Roche Oftalmo. Autor y licencia sin identificar.
+- **Infografía de los siete problemas:** @eeanimation. Reutilizada del deck de Roche Oftalmo.
+- **Artículo de OpenAI:** "Euclidean geometry in the asymptotic spectrum of tensors", preprint del 24/11/2026, autor único "OpenAI". https://raw.githubusercontent.com/openai/math/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf
+- "First theory built by an AI" es la opinión de algunos matemáticos (Jared Duker Lichtman en X), no un hecho establecido. No está revisado por pares. No es uno de los siete problemas.
+
+## Enlace con el Día 1 (añadido el 14/12/2026)
+
+- Slides "What you said yesterday", "Check Copilot on yesterday" y el paso 2 del Ejercicio 6: salen del resumen que Alicia envió el 14/12/2026. Lo escribió Copilot a partir de la transcripción de las presentaciones de grupo del Día 1. Es un resumen, no citas literales.
+- Las cinco conclusiones de "Check Copilot on yesterday" son texto literal de ese resumen.
+- Tercer freno ("Decisions are made too far from the market") y "broken telephone": de las hojas "Cascade into my business" del Día 1 (fotos de Alicia, 14/12/2026). Las hojas son confidenciales y de uso en el taller: las fotos no están en el deck.

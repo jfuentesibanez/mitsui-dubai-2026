@@ -464,3 +464,10 @@ body:has(.slide.film.on) #foot span:first-child{visibility:hidden}
 .slide:not(.ex) .inner>.timer .tt{font-size:40px}
 .slide:not(.ex) .inner>.timer .th{font-size:0;margin-top:4px}
 .slide:not(.ex) .inner>.timer .th::after{content:attr(data-ex) " \00B7  time left";font-size:15px}
+
+/* ---------- square picture left, text right ---------- */
+.slide.pic{flex-direction:row;align-items:center;gap:90px;padding-left:120px}
+.slide.pic>img{width:800px;height:800px;object-fit:cover;border-radius:10px;flex:none}
+.slide.pic .inner{flex:1;min-width:0}
+.slide.pic .h1{font-size:68px}
+.slide.pic .statement{font-size:48px;margin-top:40px}
