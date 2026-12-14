@@ -50,3 +50,18 @@ Todas las cifras son de las propias empresas. Las citas se leyeron con una herra
 - Vídeo obtenido de un post de X del 9/12/2026. ⚠️ Material de HBR: revisar derechos de uso antes de proyectar fuera del aula.
 - "When building is easy, judgement is the hard part" es paráfrasis (minuto 8:56 aprox.). "Diminished, unchanged, amplified. It is a decision" adapta su respuesta final (35:02). ⚠️ Leído en subtítulos automáticos, no cotejado con el audio. Por eso no van entre comillas.
 - En la misma entrevista se mencionan los despidos de Block de 2026. El clip no los incluye.
+
+## Ejemplos con Copilot con licencia (añadido el 14/12/2026)
+
+Tres slides nuevas, marcadas "Try it". ⚠️ Confirmar en un portátil de Mitsui que aparecen los agentes Researcher y Analyst y que Copilot tiene acceso al correo y a las reuniones.
+
+- **Analyst (sesión 2, 5 min).** Tabla `materials/shipments-fictional.csv`: 420 envíos ficticios generados por nosotros, proveedores A a F. Clave de respuestas, a 4.000 dólares por día de retraso:
+  - Supplier C: 22 de 69 tarde (31,9 %), 96 días, 384.000
+  - Supplier F: 16 de 68 (23,5 %), 69 días, 276.000
+  - Supplier D: 13 de 78 (16,7 %), 61 días, 244.000
+  - Supplier B: 7 de 57 (12,3 %), 21 días, 84.000
+  - Supplier E: 7 de 66 (10,6 %), 30 días, 120.000
+  - Supplier A: 7 de 82 (8,5 %), 29 días, 116.000
+  - Total: 306 días de retraso, 1.224.000 dólares.
+- **Tus propias tareas (sesión 3, 3 min).** Cada persona en su pantalla. No se proyecta nada.
+- **Researcher (antes del ejercicio 7).** Un portátil por equipo. Tarda varios minutos.
