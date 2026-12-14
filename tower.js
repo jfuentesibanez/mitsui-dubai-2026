@@ -121,7 +121,7 @@
         text('200 h', w, f * 1.7, RED, 1, 'right', -f, -f * .5, '600');
         text('July 2027 · trend', w, f, DIM, 1, 'right', -f, f * 1.1);
       }
-      if (stage === 3) text('2023 – 2025', [wx(2023.2), 0, 0], f * 1.1, INK, .9, 'right', -f * 1.2, 0);
+      if (stage === 3) text('2023 to 2025', [wx(2023.2), 0, 0], f * 1.1, INK, .9, 'right', -f * 1.2, 0);
     }
   }
 
