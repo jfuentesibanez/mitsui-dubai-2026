@@ -86,7 +86,11 @@
     ctx.beginPath(); for (let y = 1; y < 10 && y <= top; y++) floor(y); stroke(INK, .10 * clamp(1 - cy / 40));
     for (let y = 10; y <= 200 && y <= top; y += 10) {
       const a = clamp((top - y) / 4); ctx.beginPath(); floor(y); stroke(INK, .22 * a);
-      text(`${y} h`, [X1, y, Z1], f * .95, DIM, a * .9, 'left', f * .6);
+      // The final view keeps the grid but only labels 50-hour intervals.
+      // The 200-hour endpoint has its own label below.
+      if (stage !== 3 || (y % 50 === 0 && y < END.h)) {
+        text(`${y} h`, [X1, y, Z1], f * .95, DIM, a * .9, 'left', f * .6);
+      }
     }
     for (const y of [2, 4]) text(`${y} h`, [X1, y, Z1], f * .95, DIM, .9 * clamp(1 - cy / 30) * clamp((top - y) / 2), 'left', f * .6);
     for (let y = 2023; y <= 2027; y++) text(y, [wx(y + .5), 0, Z1 + .4], f, DIM, clamp(1 - cy / 14), 'center', 0, f);
@@ -108,8 +112,15 @@
     if (xr >= END.x - .005) {
       const w = [wx(END.x), END.h, 0], v = view(w);
       if (v[2] > NEAR) { const q = scr(v); ctx.strokeStyle = RED; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(q[0], q[1], f * .55, 0, 7); ctx.stroke(); }
-      text('200 h', w, f * 1.7, RED, 1, 'right', -f, -f * .5, '600');
-      text('July 2027 · trend', w, f, DIM, 1, 'right', -f, f * 1.1);
+      if (stage === 3 && v[2] > NEAR && scr(v)[1] < f * 1.5) {
+        // The camera looks down past the endpoint. Point to it above the frame.
+        const dy = 2 * f - scr(v)[1];
+        text('↑ 200 h', w, f * 1.15, RED, 1, 'left', f, dy, '600');
+        text('July 2027 · trend', w, f, DIM, 1, 'left', f, dy + f * 1.35);
+      } else {
+        text('200 h', w, f * 1.7, RED, 1, 'right', -f, -f * .5, '600');
+        text('July 2027 · trend', w, f, DIM, 1, 'right', -f, f * 1.1);
+      }
       if (stage === 3) text('2023 – 2025', [wx(2023.2), 0, 0], f * 1.1, INK, .9, 'right', -f * 1.2, 0);
     }
   }
