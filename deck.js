@@ -72,6 +72,8 @@
     t.querySelector('.tt').textContent = fmt(t._left);
     t.querySelector('.pg').style.strokeDashoffset = RING * (1 - t._left / t._total);
     t.classList.toggle('last', t._run && t._left <= 60 && t._left > 0); t.classList.toggle('done', t._left === 0);
+    t.classList.toggle('idle', !t._run && t._left === t._total);
+    t.querySelector('.th').dataset.ex = t.dataset.ex || '';
     t.querySelector('.th').textContent = t._left === 0 ? 'Time. Press R to reset' : t._run ? 'Running · T to pause' : t._left < t._total ? 'Paused · T to resume' : 'Click or press T to start';
   }
   function resetTimer(t) { t._run = false; t._left = t._total; drawTimer(t); }
@@ -91,6 +93,7 @@
     const timer = exercise.querySelector('.timer'), prompts = slides[i + 1];
     if (timer && prompts?.querySelector('.inner .prompt')) {
       promptTimers.set(prompts, { exercise, timer, home: timer.parentElement });
+      timer.dataset.ex = (exercise.dataset.nav || '').split('|')[0];
     }
   });
   timers.forEach(t => {

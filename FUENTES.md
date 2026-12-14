@@ -65,3 +65,18 @@ Tres slides nuevas, marcadas "Try it". ⚠️ Confirmar en un portátil de Mitsu
   - Total: 306 días de retraso, 1.224.000 dólares.
 - **Tus propias tareas (sesión 3, 3 min).** Cada persona en su pantalla. No se proyecta nada.
 - **Researcher (antes del ejercicio 7).** Un portátil por equipo. Tarda varios minutos.
+
+## El precio de leer (Sesión 1)
+- **8 dólares y 10 céntimos por 1.600 páginas:** precio de entrada por millón de tokens en la API de Anthropic, noviembre de 2026: Claude Fable 5.2, 8 $; Claude Haiku 5.5, 0,10 $. Mismos precios que en el deck de ENGIE IT.
+- **1.600 páginas:** cálculo propio. Un millón de tokens a unos 600 tokens por página. Es una estimación, no un dato publicado.
+- Ojo: los asistentes usan Copilot con licencia plana. La cifra es una referencia de mercado, no lo que paga Mitsui. Solo cuenta la lectura (entrada), no la respuesta.
+
+## Sesión 4: piezas añadidas el 14/12/2026
+- **Qué bloquea la IA en las empresas** (49 / 43 / 42 / 26 / 13 / 4): Anthropic, "Working with AI", 23/11/2026. Menciones en 66 entrevistas en 58 empresas de EE. UU.; no es una muestra representativa. https://www.anthropic.com/research/working-with-ai . Misma fuente que en los decks de CDP Roma y ENGIE IT.
+- **95 % sin retorno:** MIT NANDA, "The GenAI Divide: State of AI in Business 2025", agosto de 2025. Tomado del deck de ENGIE IT. Pendiente de contrastar la redacción exacta con el informe.
+- **El escéptico en directo y su prompt:** adaptados del deck de CDP Roma. El jefe pasa a ser "head of a business unit at a global trading and investment company".
+- **Multiplicar por cero:** adaptado de los decks de ENGIE IT y CDP Roma. Los cuatro factores (Value, Reach, Test, Owner) son una adaptación para este deck, no un modelo publicado.
+
+## Cierre: la provocación (añadido el 14/12/2026)
+- **"A hierarchy exists to move information. AI moves it better.":** paráfrasis de Dorsey en la misma entrevista de HBR. Él dice que la jerarquía sirve para que la información fluya y que la IA "diminishes the need for the communication hierarchy". No dice "better" con esa palabra.
+- **"Technologies become obsolete. So can a company.":** idea de Javier, no de Dorsey. Dorsey no dice que la empresa quede obsoleta. No atribuírsela.
