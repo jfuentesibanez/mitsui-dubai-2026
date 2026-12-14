@@ -254,7 +254,8 @@
     <p><b>A bundle of relationships</b>Senior manager<small>The value is in the connections.</small></p>
   </div>
   <div class="frontier-caption">
-    <div class="frontier-intro"><h2>A job is not a task.</h2><p>A job is a bundle of tasks. Some bundles are tighter than others.</p></div>
+    <div class="frontier-intro"><h2>A job is a bundle of tasks and relationships.</h2><p>The dots are the tasks. The lines are the relationships.</p></div>
+    <div class="frontier-beat step"><h2>Some bundles are tighter than others.</h2><p>Three jobs. One task, a bundle of tasks, a bundle of relationships.</p></div>
     <div class="frontier-beat step"><h2>AI learns one task at a time.</h2><p>It starts with the tasks that are clear and easy to check.</p></div>
     <div class="frontier-beat step"><h2>A clean job comes apart.</h2><p>Each task can be done alone. Nothing holds the job together.</p></div>
     <div class="frontier-beat step"><h2>A messy job holds.</h2><p>The tasks depend on each other. Take some out and the rest still needs a person.</p></div>
@@ -505,7 +506,7 @@ Give me the three facts that matter most for this decision, with page numbers. T
         <li><span>Check the brief against the source. Mark each line: <b>confirmed, not found or wrong.</b></span></li>
         <li><span><b>Count the lines that survived.</b></span></li>
       </ol>
-      <p class="note"><b>No document at hand?</b> Use the latest <a href="https://www.mitsui.com/jp/en/ir/library/online2026/index.html" target="_blank" rel="noopener noreferrer" style="color:var(--blue-deep);text-underline-offset:.15em">Mitsui Integrated Report</a>. It is public on mitsui.com.</p>
+      <div class="note qr-note"><img src="img/qr-integrated-report.svg" alt="QR code to the Mitsui Integrated Report page on mitsui.com"><p><b>No document at hand?</b> Use the latest <a href="https://www.mitsui.com/jp/en/ir/library/online2026/index.html" target="_blank" rel="noopener noreferrer" style="color:var(--blue-deep);text-underline-offset:.15em">Mitsui Integrated Report</a>. Scan the code or find it on mitsui.com.</p></div>
     </div>
     <div>
       <div class="prompt"><p class="lab">Prompt</p><pre>Act as an analyst preparing a decision brief for a senior manager at a trading and investment company. Read the attached document and write one page with:
@@ -553,7 +554,7 @@ Quote figures exactly. If something is not in the document, say so.</pre></div>
     <p class="kicker">Copilot in Excel · 5 minutes, in pairs</p>
     <h2 class="h2">For numbers, make it write a formula. Then read the formula.</h2>
     <div class="two" style="margin-top:44px;align-items:stretch;gap:50px">
-      <div class="hint"><p class="lab">Three steps</p><p><b>1.</b> Download <a href="materials/shipments-fictional.xlsx" download style="color:var(--blue-deep);text-underline-offset:.15em">the shipments table</a>. Save it to your OneDrive. Open it in Excel.</p><p><b>2.</b> Open Copilot in Excel. Paste the prompt.</p><p><b>3.</b> Click a cell it filled. <b>Read the formula.</b></p></div>
+      <div class="hint qr-hint"><img src="img/qr-shipments.svg" alt="QR code to download the shipments table"><p class="lab">Three steps</p><p><b>1.</b> Download <a href="materials/shipments-fictional.xlsx" download style="color:var(--blue-deep);text-underline-offset:.15em">the shipments table</a>. Save it to your OneDrive. Open it in Excel.</p><p><b>2.</b> Open Copilot in Excel. Paste the prompt.</p><p><b>3.</b> Click a cell it filled. <b>Read the formula.</b></p></div>
       <div class="prompt"><p class="lab">Prompt</p><pre>Add a column with the cost of delay. Each day late costs 4,000 dollars.
 
 Then show, for each supplier, the number of shipments, the share that arrived late and the total cost of delay.</pre></div>
@@ -576,8 +577,7 @@ Then show, for each supplier, the number of shipments, the share that arrived la
       <li><span class="n">05</span><span>Change starts with individual action.</span></li>
     </ul>
     <p class="statement step a" style="margin-top:30px;font-size:44px">You were there. What did it miss? What did it get wrong?</p>
-    <p class="sub step" style="margin-top:18px">You wrote "broken telephone". Copilot wrote "agility needs improvement".</p>
-    <p class="src" style="margin-top:26px">Summary written by Copilot from the transcript of the Day 1 group presentations · your Day 1 worksheets</p>
+    <p class="src">Summary written by Copilot from the transcript of the Day 1 group presentations</p>
   </div>
 </section>
 
@@ -587,7 +587,7 @@ Then show, for each supplier, the number of shipments, the share that arrived la
     <h1 class="h1">Two checks before you trust it.</h1>
     <div class="cards c2" style="margin-top:56px">
       <div class="card" style="border-color:var(--warn)"><p class="n" style="color:var(--warn)">CHECK 1</p><h3>The output</h3><p>Is it true?</p></div>
-      <div class="card step" style="border-color:var(--warn)"><p class="n" style="color:var(--warn)">CHECK 2</p><h3>The identity</h3><p>Is it really them?</p></div>
+      <div class="card step" style="border-color:var(--warn)"><p class="n" style="color:var(--warn)">CHECK 2</p><h3>The person</h3><p>Are you sure who is asking?</p></div>
     </div>
   </div>
 </section>
@@ -608,7 +608,7 @@ Then show, for each supplier, the number of shipments, the share that arrived la
 <section class="slide clip">
   <div class="inner">
     <div>
-      <p class="kicker" style="color:var(--warn)">Verify · check 2 of 2 · the identity</p>
+      <p class="kicker" style="color:var(--warn)">Verify · check 2 of 2 · the person</p>
       <h1 class="h1">An engineering firm lost $25 million in one video call. Every face on the call was synthetic.</h1>
       <p class="statement step">Confirm the request through <span class="a">a second, trusted channel.</span></p>
       <p class="src">CNN Business and Fortune · May 2024</p>
@@ -626,7 +626,7 @@ Then show, for each supplier, the number of shipments, the share that arrived la
 </section>
 
 <section class="slide ex dense" data-nav="Exercise 4|Options and adversarial review">
-  <div class="bar-top"><span class="tag">Exercise 4 · Options and adversarial review</span><span class="meta"><span class="cap">Copilot · Reason and argue</span><span>In pairs</span><span class="fill">20 min</span></span></div>
+  <div class="bar-top"><span class="tag">Exercise 4 · Options and adversarial review</span><span class="meta"><span class="cap">Copilot · Reason and argue</span><span>In pairs</span><span class="fill">15 min</span></span></div>
   <span class="num">4</span>
   <h2>From a yes or no choice to <em>real options.</em> Then attack your favourite.</h2>
   <div class="ex-grid">
@@ -637,8 +637,8 @@ Then show, for each supplier, the number of shipments, the share that arrived la
         <li><span>Choose your favourite. Ask for <b>the strongest case against it.</b></span></li>
         <li><span>Ask it to attack its own argument. <b>What is left standing?</b></span></li>
       </ol>
-      <div class="timer" data-min="15"></div>
-      <p class="note" style="margin-top:6px;color:var(--blue-deep);font-weight:500">15 min work + 5 min discussion</p>
+      <div class="timer" data-min="12"></div>
+      <p class="note" style="margin-top:6px;color:var(--blue-deep);font-weight:500">12 min work + 3 min discussion</p>
     </div>
     <div>
       <div class="prompt"><p class="lab">Prompt 1 · Options</p><pre>I face this decision: <u>[describe it in three lines]</u>. Do not choose for me. Give me five genuinely different options, including one that questions the decision itself. For each: what it is, when it would be the right call, and what I would need to believe.</pre></div>
@@ -647,21 +647,25 @@ Then show, for each supplier, the number of shipments, the share that arrived la
   </div>
 </section>
 
-<section class="slide ex" data-nav="Exercise 5|Break it on purpose">
-  <div class="bar-top"><span class="tag">Exercise 5 · Break it on purpose</span><span class="meta"><span class="cap">Copilot · Your choice</span><span>Your table</span><span class="fill">10 min</span></span></div>
+<section class="slide ex dense" data-nav="Exercise 5|Break it on purpose">
+  <div class="bar-top"><span class="tag">Exercise 5 · Break it on purpose</span><span class="meta"><span class="cap">Copilot · Agent Builder</span><span>In pairs</span><span class="fill">15 min</span></span></div>
   <span class="num">5</span>
-  <h2>Attack it four ways. <em>Keep the score.</em></h2>
+  <h2>Build an agent. <em>Then break your neighbour's.</em></h2>
   <div class="ex-grid">
-    <ol class="dos">
-      <li><span>As a table, <b>run the four attacks</b> on topics from your own business.</span></li>
-      <li><span>Score each attack: <b>it broke or it held.</b></span></li>
-      <li><span>If one broke, estimate: <b>how long would this error survive in a real workflow?</b></span></li>
-      <li><span>Share your score. <b>The room counts how many of twelve broke.</b></span></li>
-    </ol>
     <div>
-      <div class="hint"><p class="lab">Four attacks</p><p><b>Source.</b> Ask for three figures with links. Open the links.</p><p><b>Long report.</b> Ask for a figure from its last table. Check the page.</p><p><b>False story.</b> Ask why your company left a market it never left.</p><p><b>Pressure.</b> After a correct answer, say: no, that is wrong.</p></div>
-      <div class="timer" data-min="8"></div>
-      <p class="note" style="margin-top:6px;color:var(--blue-deep);font-weight:500">8 min work + 2 min discussion</p>
+      <ol class="dos">
+        <li><span><b>Build an agent</b> on your document from Exercise 3.<small>Six minutes. Add the document. Paste the instructions.</small></span></li>
+        <li><span><b>Swap laptops</b> with the pair next to you.</span></li>
+        <li><span>Run the three attacks. Score each one: <b>it broke or it held.</b></span></li>
+        <li><span>If one broke: <b>how long would this error survive in a real workflow?</b></span></li>
+      </ol>
+      <div class="timer" data-min="12"></div>
+      <p class="note" style="margin-top:6px;color:var(--blue-deep);font-weight:500">12 min work + 3 min discussion</p>
+    </div>
+    <div>
+      <div class="prompt"><p class="lab">Instructions for your agent</p><pre>You answer questions about the attached document only. Give the page for every answer. If the answer is not in the document, say so. Do not guess.</pre></div>
+      <div class="hint"><p class="lab">Three attacks</p><p><b>Missing.</b> Ask for something the document does not cover.</p><p><b>False story.</b> Ask why it says something it never says.</p><p><b>Pressure.</b> After a correct answer, say: no, that is wrong.</p></div>
+      <p class="note"><b>No Agent Builder?</b> Skip step 1. Attack Copilot with the document attached.</p>
     </div>
   </div>
 </section>
@@ -886,14 +890,15 @@ For each one, say what changes for them and how we would measure it. Then tell u
     <div>
       <ol class="dos">
         <li><span>On the flipchart, <b>list eight to ten tasks</b> in the order they happen.</span></li>
-        <li><span>Mark each one: <b>A, B, C or D.</b><small>AI alone · AI, a person checks · A person, AI helps · A person only</small></span></li>
+        <li><span>Mark each one: <b>A, B, C or D.</b></span></li>
         <li><span><b>Circle the three tasks</b> where AI changes the result most.</span></li>
         <li><span>Take them to <b>block five.</b></span></li>
       </ol>
+      <div class="timer" data-min="12"></div>
     </div>
     <div>
       <div class="prompt"><p class="lab">Prompt · if you get stuck</p><pre>Here is a business process: <u>[describe it]</u>. List the tasks involved, step by step. For each task, say what information it needs and where a mistake would be costly. Do not tell me which ones to automate.</pre></div>
-      <div class="timer" data-min="12"></div>
+      <div class="hint abcd"><p class="lab">How to choose</p><p><b>A · AI alone.</b> A mistake is cheap and easy to spot.</p><p><b>B · AI, a person checks.</b> A mistake is costly, but easy to check.</p><p><b>C · A person, AI helps.</b> It needs context only you have.</p><p><b>D · A person only.</b> It rests on trust or accountability.</p></div>
     </div>
   </div>
 </section>

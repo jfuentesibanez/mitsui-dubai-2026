@@ -418,7 +418,9 @@ body:has(.slide.film.on) #foot span:first-child{visibility:hidden}
 .messy-labels p{position:absolute;width:520px;margin-left:-260px;text-align:center;font-size:27px;color:#C9CED8;transition:opacity .6s}
 .messy-labels p:nth-child(1){left:390px} .messy-labels p:nth-child(2){left:960px} .messy-labels p:nth-child(3){left:1530px}
 .messy-labels b{display:block;font-size:19px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--sky);margin-bottom:8px}
-.messy[data-stage="2"] .messy-labels p:not(:nth-child(1)),.messy[data-stage="3"] .messy-labels p:nth-child(1){opacity:.3}
+.messy[data-stage="3"] .messy-labels p:not(:nth-child(1)),.messy[data-stage="4"] .messy-labels p:nth-child(1){opacity:.3}
+.messy[data-stage="0"] .messy-labels p,.messy:not([data-stage]) .messy-labels p{opacity:0}
+.messy[data-stage="0"] .frontier-legend span:last-child{opacity:0} .messy .frontier-legend span{transition:opacity .6s}
 .messy .frontier-caption h2{font-size:58px}
 
 /* ---------- real cases: guess the level ---------- */
@@ -503,3 +505,12 @@ body:has(.slide.solo.on) #foot{visibility:hidden}
 .vb .y{position:absolute;top:100%;margin-top:12px;font-size:21px;color:var(--fog);white-space:nowrap}
 .vb.hot i{background:var(--warn)} .vb.hot .v{color:var(--warn)}
 .vcharts+.src{margin-top:70px}
+
+/* ---------- note with a QR code ---------- */
+.qr-note{display:flex;align-items:center;gap:26px}
+.qr-note img{width:150px;height:150px;flex:none;border-radius:6px}
+.qr-note p{margin:0}
+.qr-hint{position:relative;padding-right:200px}
+.qr-hint img{position:absolute;right:24px;top:24px;width:160px;height:160px;border-radius:6px}
+.hint.abcd p:not(.lab){font-size:26px}
+.hint.abcd{margin-top:22px}
