@@ -53,9 +53,9 @@ Todas las cifras son de las propias empresas. Las citas se leyeron con una herra
 
 ## Ejemplos con Copilot con licencia (añadido el 14/12/2026)
 
-Tres slides nuevas, marcadas "Try it". ⚠️ Confirmar en un portátil de Mitsui que aparecen los agentes Researcher y Analyst y que Copilot tiene acceso al correo y a las reuniones.
+Tres slides nuevas, marcadas "Try it". ⚠️ Confirmar en un portátil de Mitsui que aparece el agente Researcher, que Copilot funciona dentro de Excel y que Copilot tiene acceso al correo y a las reuniones.
 
-- **Analyst (sesión 2, 5 min).** Tabla `materials/shipments-fictional.csv`: 420 envíos ficticios generados por nosotros, proveedores A a F. Clave de respuestas, a 4.000 dólares por día de retraso:
+- **Copilot en Excel (sesión 2, 5 min).** Sustituye a la slide de Analyst. Archivo `materials/shipments-fictional.xlsx` (mismo contenido en `.csv`): 420 envíos ficticios generados por nosotros, proveedores A a F. ⚠️ Copilot en Excel pide el archivo en OneDrive o SharePoint con autoguardado. Sin probar en un portátil de Mitsui. Clave de respuestas, a 4.000 dólares por día de retraso:
   - Supplier C: 22 de 69 tarde (31,9 %), 96 días, 384.000
   - Supplier F: 16 de 68 (23,5 %), 69 días, 276.000
   - Supplier D: 13 de 78 (16,7 %), 61 días, 244.000
