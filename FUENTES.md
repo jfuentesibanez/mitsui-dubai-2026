@@ -117,3 +117,7 @@ Tres slides nuevas, marcadas "Try it". ⚠️ Confirmar en un portátil de Mitsu
 ### Vídeo "A message from Tokyo" (tras el caso Arup)
 
 - `video/tokyo-message.mp4`, 22 s. Vídeo sintético de Javier hecho con HeyGen el 15/12/2026. Ni está en Tokio ni habla japonés. ⚠️ Japonés sin revisar por un nativo.
+
+## Closing: sand to silicon
+
+Images `img/sand-cinematic.jpg`, `img/silicon-macro.jpg` and `img/silicon-cinematic.jpg`: reused from the speaker's own closing sequence in earlier decks.
