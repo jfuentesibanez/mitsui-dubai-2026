@@ -514,3 +514,9 @@ body:has(.slide.solo.on) #foot{visibility:hidden}
 .qr-hint img{position:absolute;right:24px;top:24px;width:160px;height:160px;border-radius:6px}
 .hint.abcd p:not(.lab){font-size:26px}
 .hint.abcd{margin-top:22px}
+.slide.pic.solo.paper.ink{background:#000}
+.frontier-label .fm{font-size:22px;font-weight:600;fill:#F2F4F8}
+.frontier-label .fy{font-size:18px;fill:#8E97A8;letter-spacing:.06em}
+.frontier-caption p.fx span{margin-left:44px;white-space:nowrap}
+.frontier-caption p.fx b{color:#fff;font-weight:600}
+.case-opts.key{margin-top:0}

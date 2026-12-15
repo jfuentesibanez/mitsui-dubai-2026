@@ -11,6 +11,7 @@ const stages=[...svg.querySelectorAll(':scope > circle')].map(circle=>{
  svg.insertBefore(group,circle);group.append(circle,boundary);
  return group;
 });
+svg.querySelectorAll('.frontier-label').forEach(l=>stages[+l.dataset.stage].append(l));
 const arrows=[...svg.querySelectorAll(':scope > path')];
 let previous='', raf=0, box=[0,-20,2000,740];
 function update(force=false){

@@ -101,3 +101,19 @@ Tres slides nuevas, marcadas "Try it". ⚠️ Confirmar en un portátil de Mitsu
 - Cuota de motores eléctricos en la potencia mecánica de las fábricas de EE. UU. (tabla 3, datos de DuBoff): 475 de 9.853 mil CV en 1899 (5 %), 4.582 de 18.563 en 1909 (25 %), 15.612 de 29.394 en 1919 (53 %), 33.844 de 43.158 en 1929 (78 %).
 - Productividad del trabajo en manufacturas (tabla 2, índice de Kendrick, 1879 = 100): 146,2 en 1899; 166,5 en 1909; 186,6 en 1919; 321,5 en 1929. Los crecimientos por década (+14 %, +12 %, +72 %) son cálculo propio a partir de ese índice.
 - **Paul David, "The Dynamo and the Computer", AER 80(2), 1990.** Leído el PDF. Menos del 5 % en 1899; algo más de la mitad a principios de los años veinte, cuatro décadas después de la primera central; la mitad de la aceleración de 5 puntos de la PTF en 1919-29 se asocia al aumento de motores. https://gwern.net/doc/economics/automation/1990-david.pdf
+
+### Clip de Terence Tao (apertura)
+
+- `video/tao-stage.mp4`, 88 s. Recorte de un post de X de @0x0SojalSec (14/12/2026), sin la cortinilla final de @vitrupo.
+- Entrevista con Brian Greene, World Science Festival, según la prensa del 13/12/2026 (Benzinga, OfficeChai). ⚠️ No hemos visto la grabación original ni su fecha exacta.
+- Contenido leído por los subtítulos incrustados. ⚠️ Audio sin escuchar.
+- ⚠️ Material de terceros en un repositorio público.
+
+### Skydive (vuelta de la comida)
+
+- OpenAI anunció Skydive el 14/12/2026: control del ordenador por voz o texto desde la app de ChatGPT para macOS. Fuentes: CNBC y TechCrunch, 14/12/2026; post de OpenAI en X.
+- Disponibilidad según la prensa: usuarios Pro fuera del EEE, Reino Unido y Suiza; Business Premium en todo el mundo. ⚠️ Sin probar con la cuenta de Javier.
+
+### Vídeo "A message from Tokyo" (tras el caso Arup)
+
+- `video/tokyo-message.mp4`, 22 s. Vídeo sintético de Javier hecho con HeyGen el 15/12/2026. Ni está en Tokio ni habla japonés. ⚠️ Japonés sin revisar por un nativo.
